@@ -6,4 +6,4 @@
 
 &#x2B1C; [The Simple Parable (简单寓言)](https://github.com/simpleliangsl/the-simple-blog/wiki/The-Simple-Parable-(%E7%AE%80%E5%8D%95%E5%AF%93%E8%A8%80)) (2016-09-24 03:14)
 
-&#x2B1B; 
+&#x2B1B; [趣题](https://github.com/simpleliangsl/the-simple-blog/wiki/%E8%B6%A3%E9%A2%98) (2021-07-19)
