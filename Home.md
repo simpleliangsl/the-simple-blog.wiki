@@ -4,6 +4,8 @@
 
 &#x1F532; [简语](https://github.com/simpleliangsl/the-simple-blog/wiki/%E7%AE%80%E8%AF%AD) (2016-06-30)
 
+&#x1F532; [自动化测试的构造和解释](https://github.com/simpleliangsl/the-simple-blog/wiki/%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%E7%9A%84%E6%9E%84%E9%80%A0%E5%92%8C%E8%A7%A3%E9%87%8A)
+
 &#x2B1C; [喵国假闻](https://github.com/simpleliangsl/the-simple-blog/wiki/%E5%96%B5%E5%9B%BD%E5%81%87%E9%97%BB) (2020-02-02)
 
 &#x2B1C; [The Simple Parable (简单寓言)](https://github.com/simpleliangsl/the-simple-blog/wiki/The-Simple-Parable-(%E7%AE%80%E5%8D%95%E5%AF%93%E8%A8%80)) (2016-09-24 03:14)
