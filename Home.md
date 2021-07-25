@@ -11,3 +11,5 @@
 &#x2B1C; [The Simple Parable (简单寓言)](https://github.com/simpleliangsl/the-simple-blog/wiki/The-Simple-Parable-(%E7%AE%80%E5%8D%95%E5%AF%93%E8%A8%80)) (2016-09-24 03:14)
 
 &#x2B1B; [趣题](https://github.com/simpleliangsl/the-simple-blog/wiki/%E8%B6%A3%E9%A2%98) (2021-07-19)
+
+&#x2B1B; [勾股定理的证明](https://github.com/simpleliangsl/the-simple-blog/wiki/%E5%8B%BE%E8%82%A1%E5%AE%9A%E7%90%86%E7%9A%84%E8%AF%81%E6%98%8E) (2021-07-25)
