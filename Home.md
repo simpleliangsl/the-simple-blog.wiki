@@ -1,6 +1,6 @@
 &#x2B1C;虚构 &#x1F532;认知 &#x2B1B;视界
 
-&#x1F532; [A Programming Model (一种编程模型)](https://github.com/simpleliangsl/the-simple-blog/wiki/A-Programming-Model) (2021-07-27)
+&#x1F532; [A Programming Model (一种编程模型)](https://github.com/simpleliangsl/the-simple-blog/wiki/A-Programming-Model-(%E4%B8%80%E7%A7%8D%E7%AE%80%E5%8D%95%E7%9A%84%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B)) (2021-07-27)
 
 &#x1F532; [Cute Little Counter (从小小计数器说起)](https://github.com/simpleliangsl/the-simple-blog/wiki/Cute-Little-Counter-(%E4%BB%8E%E5%B0%8F%E5%B0%8F%E8%AE%A1%E6%95%B0%E5%99%A8%E8%AF%B4%E8%B5%B7)) (2021-06-11)
 
