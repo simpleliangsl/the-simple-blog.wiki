@@ -110,14 +110,13 @@ elapsed_time = stopwatch.elapsed_time()
 这样我们就可以拿着秒表跑来跑去啦~
 
 
-**请好好活在问题领域!!!**
-|高层问题领域(High-Level Problem-Domain Terms)：用户视角|
-|:---------:|
-|底层问题领域(Low-Level Problem-Domain Terms)：问题域相关的原语，词汇表和构件，业务对象层，服务层|
-|底层实现结构(Low-Level Implementation Structures)：基本算法和数据结构，排序算法，查找算法，栈，链表等|
-|编程语言结构和工具(Programming-Language Structures and Tools)：语言的基础数据类型，控制结构等|
-|操作系统操作和机器指令(Operating-System Operations and Machine Instructions)|
-
+**请好好活在问题领域!!!** `注：下表来自"Code Complete 2"`
+|🟪 高层问题领域(High-Level Problem-Domain Terms)：用户视角|
+|:---------|
+|🟦 底层问题领域(Low-Level Problem-Domain Terms)：问题域相关的原语，词汇表和构件，业务对象层，服务层|
+|🟩 底层实现结构(Low-Level Implementation Structures)：基本算法和数据结构，排序算法，查找算法，栈，链表等|
+|🟨 编程语言结构和工具(Programming-Language Structures and Tools)：语言的基础数据类型，控制结构等|
+|⬛ 操作系统操作和机器指令(Operating-System Operations and Machine Instructions)|
 ------------------
 > #### 面向对象
 
