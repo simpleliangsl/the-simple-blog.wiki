@@ -1,1 +1,1 @@
-All rights reserved by Simple
+🔳 All rights reserved by Simple Liang
